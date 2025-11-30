@@ -1,0 +1,99 @@
+Item ID,Name,Category,Stackable,Expiry,Weight (kg),Volume (cm³),Width (cm),Depth (cm),Height (cm),Size Class,Perishable,Units per Box,Frequency
+0,Hydrochloric Acid (37% Solution),Corrosive Liquid,Yes,2027-05-12,1.25,1000.0,10.0,10.0,22.0,XXL,Yes,44,0.78
+1,Acetone (Lab Grade),Flammable Solvent,No,2026-11-30,0.9,800.0,12.0,12.0,20.0,XXL,Yes,26,0.09
+2,Sodium Hydroxide (NaOH Pellets),Caustic Solid,No,2028-03-15,2.0,2250.0,15.0,15.0,10.0,XSS,Yes,45,0.94
+3,"Ethanol (96%, Denatured)",Flammable Liquid,Yes,2025-12-01,0.75,500.0,8.0,8.0,18.0,M1,Yes,13,0.74
+4,Aspirin (Acetylsalicylic Acid),Pharmaceutical Powder,Yes,2026-07-20,0.1,125.0,5.0,5.0,5.0,S1,Yes,41,0.14
+5,Sulfuric Acid (95-98%),Corrosive Liquid,No,2027-10-15,1.8,1000.0,12.0,12.0,25.0,XSS,Yes,20,0.0
+6,Dichloromethane (DCM),Toxic Solvent,Yes,2026-05-22,1.33,500.0,10.0,10.0,20.0,S1,Yes,48,0.13
+7,Potassium Permanganate (KMnO₄ Crystals),Oxidizing Solid,No,2028-01-30,0.5,768.0,8.0,8.0,12.0,XXL,Yes,25,0.22
+8,Formaldehyde (37% Aqueous Solution),Toxic/Preservative Liquid,No,2025-09-10,1.5,1000.0,15.0,15.0,20.0,XL2,Yes,19,0.15
+9,Paracetamol (Acetaminophen Powder),Pharmaceutical,No,2027-04-05,0.15,216.0,6.0,6.0,6.0,L2,Yes,26,0.83
+10,Hydrogen Peroxide (30% Solution),Oxidizer Liquid,Yes,2026-08-14,1.1,500.0,10.0,10.0,18.0,L2,Yes,59,0.69
+11,"Sodium Chloride (NaCl, Lab Grade)",Inert Solid,No,2030-12-31,2.5,4000.0,20.0,20.0,10.0,S1,Yes,40,0.56
+12,Ethyl Acetate (Lab Grade),Flammable Solvent,No,2026-03-18,0.9,750.0,10.0,10.0,15.0,M1,Yes,10,0.93
+13,Ibuprofen (Powder USP Grade),Pharmaceutical,No,2027-11-22,0.1,125.0,5.0,5.0,5.0,M1,Yes,27,0.86
+14,Nitric Acid (65% Solution),Corrosive/Oxidizer,Yes,2026-06-30,1.4,1000.0,10.0,10.0,20.0,XXL,Yes,42,0.28
+15,Methanol (ACS Reagent Grade),Flammable Liquid,Yes,2026-09-15,0.79,1000.0,10.0,10.0,20.0,M1,Yes,39,0.94
+16,Ammonium Hydroxide (28-30% NH3),Corrosive Base,No,2027-02-28,1.2,1000.0,12.0,12.0,25.0,XSS,Yes,35,0.58
+17,Silver Nitrate (Crystalline),Oxidizer/Light-Sensitive,No,2028-05-15,0.25,200.0,5.0,5.0,8.0,S1,Yes,13,0.7
+18,"Acetic Acid (Glacial, 99.7%)",Corrosive Liquid,Yes,2027-07-30,1.05,1000.0,10.0,10.0,18.0,M1,Yes,28,0.56
+19,Calcium Chloride (Anhydrous Pellets),Desiccant,No,2029-01-01,5.0,2700.0,15.0,15.0,12.0,XSS,Yes,28,0.83
+20,Hexane (HPLC Grade),Flammable Solvent,No,2026-04-20,0.65,500.0,10.0,10.0,15.0,XS,Yes,60,0.18
+21,Potassium Hydroxide (KOH Pellets),Caustic Solid,No,2028-08-15,2.5,2250.0,15.0,15.0,10.0,XXL,Yes,36,0.67
+22,Glycerol (USP Grade),Viscous Liquid,No,2027-12-31,1.26,1000.0,12.0,12.0,20.0,XS,Yes,54,0.23
+23,Sodium Bicarbonate (Food Grade),Inert Solid,No,2029-06-30,5.0,6000.0,20.0,20.0,15.0,L2,Yes,56,0.55
+24,Toluene (ACS Grade),Flammable Solvent,Yes,2026-10-15,0.87,1000.0,10.0,10.0,18.0,S1,Yes,49,0.75
+25,Hydrofluoric Acid (48% Solution),Extremely Corrosive,Yes,2025-12-31,1.1,500.0,10.0,10.0,15.0,S1,Yes,11,0.73
+26,Phenolphthalein (Indicator Grade),Laboratory Reagent,No,2028-03-15,0.05,125.0,5.0,5.0,5.0,S1,Yes,13,0.58
+27,Isopropanol (99.5% IPA),Flammable Liquid,Yes,2026-11-30,0.79,1000.0,10.0,10.0,20.0,L2,Yes,28,0.79
+28,Copper Sulfate (Pentahydrate Crystals),Toxic Solid,Yes,2028-07-20,1.2,1200.0,10.0,10.0,12.0,XL2,Yes,35,0.72
+29,Ammonium Nitrate (Granular),Oxidizing Solid,No,2027-09-30,3.0,3500.0,18.0,18.0,20.0,XS,Yes,34,0.31
+30,Sodium Bicarbonate (Pharmaceutical Grade),Inert Solid,No,2030-04-20,6.0,8500.0,25.0,25.0,20.0,S1,Yes,57,0.97
+31,Potassium Dichromate (Crystalline),Toxic/Oxidizing Solid,Yes,2026-12-01,0.4,350.0,6.0,6.0,8.0,XS,Yes,42,0.99
+32,Glycerin (USP Grade),Viscous Liquid,Yes,2027-11-10,1.15,800.0,10.0,10.0,20.0,M1,Yes,39,0.7
+33,"Acetone (Anhydrous, Reagent Grade)",Flammable Solvent,No,2026-05-05,0.85,600.0,14.0,14.0,22.0,XL2,Yes,21,0.17
+34,"Hydrogen Chloride (Gas, Compressed)",Corrosive Gas,No,2025-08-15,5.0,,30.0,15.0,15.0,XXL,Yes,50,0.81
+35,Calcium Carbonate (Ground Powder),Inert Solid,Yes,2028-03-01,4.0,8000.0,20.0,20.0,25.0,XXL,Yes,46,0.49
+36,Sodium Hypochlorite (5% Solution),Oxidizing Liquid,Yes,2027-02-28,1.2,1000.0,10.0,10.0,18.0,XSS,Yes,15,0.73
+37,"Tetrahydrofuran (THF, HPLC Grade)",Flammable Solvent,No,2026-11-01,0.7,500.0,8.0,8.0,16.0,XS,Yes,37,0.44
+38,Sodium Chloride (Food Grade),Inert Solid,Yes,2030-01-15,3.5,5000.0,20.0,20.0,20.0,S1,Yes,10,0.78
+39,Potassium Nitrate (KNO₃) Source: PubChem / ChemSpider,Oxidizer Solid,Yes,2027-06-05,1.8,1440.0,12.0,12.0,14.0,XXL,Yes,58,1.0
+40,Magnesium Sulfate (Heptahydrate),Inert Solid,Yes,2028-04-25,1.0,800.0,8.0,8.0,10.0,XS,Yes,13,0.56
+41,Sodium Bisulfate (Granular),Acidic Solid,No,2026-09-30,1.2,1200.0,10.0,10.0,15.0,XS,Yes,25,0.33
+42,"Zinc Chloride (ZnCl₂ Solution, 50%)",Corrosive Liquid,No,2027-03-15,1.3,800.0,10.0,10.0,18.0,M1,Yes,40,0.95
+43,Sodium Thiosulfate (Na₂S₂O₃),Reducing Agent Solid,No,2026-12-01,0.8,640.0,8.0,8.0,8.0,M1,Yes,12,0.32
+44,Carbon Tetrachloride (CCl₄),Toxic Solvent,Yes,2026-07-20,1.6,500.0,10.0,10.0,20.0,M1,Yes,15,0.95
+45,Sodium Acetate (NaOAc),Inorganic Salt Solid,Yes,2027-01-15,1.4,1440.0,12.0,12.0,10.0,L2,Yes,43,0.58
+46,"Butanol (n-Butyl Alcohol, 99%)",Flammable Liquid,No,2026-02-05,1.0,1000.0,12.0,12.0,25.0,XS,Yes,10,0.61
+47,Lithium Hydroxide (LiOH),Caustic Solid,No,2028-05-01,2.6,2700.0,15.0,15.0,12.0,XXL,Yes,22,0.12
+48,Lead (II) Nitrate (Pb(NO₃)₂),Toxic/Oxidizer Solid,Yes,2027-09-10,1.4,1200.0,10.0,10.0,15.0,M1,Yes,16,0.55
+49,Sodium Hypochlorite (5%),Corrosive Liquid,No,2026-11-12,1.2,1000.0,15.0,15.0,25.0,S1,Yes,55,0.51
+50,Hydroxychloroquine Sulfate,Pharmaceutical Powder,No,2028-02-19,0.2,150.0,8.0,8.0,6.0,M1,Yes,33,0.52
+51,Sodium Peroxide (Na₂O₂),Oxidizer Solid,No,2027-08-05,1.0,1000.0,10.0,10.0,10.0,XSS,Yes,33,0.35
+52,"Potassium Chloride (KCl, Crystalline)",Inert Solid,No,2030-05-25,1.5,1500.0,12.0,12.0,12.0,M1,Yes,52,0.36
+53,Manganese Dioxide (MnO₂),Oxidizing Solid,No,2028-12-15,0.9,800.0,10.0,10.0,10.0,XSS,Yes,44,0.76
+54,"Chlorine Gas (Compressed, 100% Pure)",Toxic Gas,Yes,2026-04-30,7.0,,20.0,20.0,60.0,XSS,Yes,51,0.29
+55,Ammonium Dichromate (NH₄)₂Cr₂O₇,Oxidizing Solid,Yes,2026-08-15,1.5,1200.0,10.0,10.0,15.0,M1,Yes,21,0.48
+56,Acetone (C₃H₆O),Flammable Liquid,No,2027-05-01,1.2,1000.0,10.0,10.0,20.0,S1,Yes,46,0.41
+57,Ferric Chloride (FeCl₃),Corrosive Solid,No,2027-02-20,1.7,1500.0,12.0,12.0,12.0,S1,Yes,43,0.92
+58,Potassium Permanganate (KMnO₄),Oxidizing Solid,Yes,2026-09-30,1.0,1200.0,12.0,12.0,12.0,XS,Yes,22,0.93
+59,Sodium Carbonate (Na₂CO₃),Inorganic Salt Solid,No,2028-04-10,2.0,2250.0,15.0,15.0,15.0,S1,Yes,28,0.66
+60,Toluene (C₆H₅CH₃),Flammable Liquid,Yes,2027-07-25,1.1,900.0,10.0,10.0,18.0,XSS,Yes,24,0.11
+61,"Hydrogen Peroxide (H₂O₂, 30%)",Oxidizer Liquid,No,2027-06-10,1.4,1000.0,12.0,12.0,20.0,XXL,Yes,12,0.87
+62,"Sodium Hydroxide (NaOH, Flakes)",Caustic Solid,No,2026-12-05,1.3,1000.0,8.0,8.0,12.0,M1,Yes,59,0.96
+63,"Sulfuric Acid (H₂SO₄, 98%)",Corrosive Liquid,No,2027-03-15,1.6,1000.0,12.0,12.0,20.0,XS,Yes,34,0.1
+64,Calcium Chloride (CaCl₂),Inorganic Salt Solid,Yes,2026-10-05,1.8,1500.0,10.0,10.0,15.0,L2,Yes,42,0.58
+65,Potassium Iodide (KI),Inorganic Salt Solid,No,2027-01-25,1.2,1200.0,12.0,12.0,12.0,M1,Yes,14,0.42
+66,Ammonium Nitrate (NH₄NO₃),Explosive Solid,No,2028-03-01,2.0,2250.0,15.0,15.0,15.0,XL2,Yes,16,0.05
+67,"Formaldehyde (HCHO, 37%)",Toxic Liquid,Yes,2026-09-05,1.4,1000.0,12.0,12.0,18.0,L2,Yes,41,0.77
+68,"Phosphoric Acid (H₃PO₄, 85%)",Acidic Liquid,No,2027-01-10,1.5,1000.0,12.0,12.0,20.0,XXL,Yes,55,0.98
+69,"Nitric Acid (HNO₃, 70%)",Corrosive Liquid,Yes,2027-11-05,1.5,1000.0,12.0,12.0,20.0,XS,Yes,57,0.12
+70,Sodium Bicarbonate (NaHCO₃),Inorganic Salt Solid,No,2028-02-20,1.0,1200.0,12.0,12.0,12.0,L2,Yes,31,0.04
+71,Magnesium Sulfate (MgSO₄),Inorganic Salt Solid,Yes,2026-12-15,1.5,1800.0,15.0,15.0,15.0,S1,Yes,45,0.77
+72,"Hydrogen Chloride (HCl, 37%)",Corrosive Gas Liquid,Yes,2027-04-01,1.0,800.0,10.0,10.0,15.0,XSS,Yes,29,0.4
+73,Zinc Sulfate (ZnSO₄),Inorganic Salt Solid,No,2026-11-10,1.0,1200.0,12.0,12.0,12.0,S1,Yes,44,0.27
+74,"Acetic Acid (CH₃COOH, 99%)",Acidic Liquid,Yes,2027-09-05,1.2,1000.0,10.0,10.0,15.0,XL2,Yes,11,0.78
+75,Sodium Nitrite (NaNO₂),Toxic Solid,No,2027-03-15,1.4,1500.0,15.0,15.0,15.0,XS,Yes,46,0.5
+76,Potassium Chloride (KCl),Inorganic Salt Solid,Yes,2028-06-01,1.1,1300.0,12.0,12.0,12.0,XS,Yes,43,0.66
+77,Calcium Hydroxide (Ca(OH)₂),Caustic Solid,Yes,2026-08-15,1.3,1200.0,10.0,10.0,12.0,XS,Yes,56,0.62
+78,Sodium Thiosulfate (Na₂S₂O₃),Inorganic Salt Solid,No,2026-10-10,1.0,1200.0,12.0,12.0,12.0,S1,Yes,55,0.04
+79,Aluminum Chloride (AlCl₃),Corrosive Solid,No,2027-05-10,1.3,1200.0,12.0,12.0,12.0,L2,Yes,37,0.74
+80,Lead(II) Nitrate (Pb(NO₃)₂),Toxic Solid,No,2027-12-15,1.5,1500.0,10.0,10.0,15.0,S1,Yes,55,0.76
+81,Sodium Carbonate (Na₂CO₃),Inorganic Salt Solid,Yes,2026-07-20,1.2,1500.0,15.0,15.0,15.0,XSS,Yes,54,0.1
+82,"Hydrochloric Acid (HCl, 37%)",Corrosive Liquid,Yes,2027-02-15,1.1,1000.0,10.0,10.0,12.0,XS,Yes,52,0.51
+83,Sodium Hypochlorite (NaOCl),Oxidizing Liquid,No,2027-05-05,1.3,1200.0,12.0,12.0,12.0,S1,Yes,37,0.22
+84,Potassium Iodide (KI),Inorganic Salt Solid,Yes,2026-11-01,1.4,1500.0,15.0,15.0,12.0,S1,Yes,24,0.67
+85,Ammonium Chloride (NH₄Cl),Inorganic Salt Solid,No,2026-10-15,1.1,1300.0,12.0,12.0,12.0,XXL,Yes,54,0.43
+86,Acetone (C₃H₆O),Organic Solvent Liquid,Yes,2027-01-25,1.0,900.0,12.0,12.0,12.0,S1,Yes,29,0.72
+87,Magnesium Oxide (MgO),Inorganic Solid,No,2026-09-30,1.2,1300.0,10.0,10.0,12.0,L2,Yes,26,0.89
+88,Potassium Permanganate (KMnO₄),Oxidizing Solid,No,2027-08-20,1.3,1400.0,12.0,12.0,12.0,XSS,Yes,40,0.57
+89,"Sulfuric Acid (H₂SO₄, 98%)",Corrosive Liquid,No,2026-12-01,1.5,1000.0,10.0,10.0,15.0,S1,Yes,59,0.24
+90,Sodium Chloride (NaCl),Inorganic Salt Solid,No,2027-06-10,1.0,1600.0,15.0,15.0,15.0,S1,Yes,57,0.22
+91,Potassium Sulfate (K₂SO₄),Inorganic Salt Solid,No,2026-08-30,1.2,1700.0,15.0,15.0,15.0,S1,Yes,27,0.14
+92,Sodium Acetate (NaOAc),Inorganic Salt Solid,Yes,2027-07-15,1.3,1300.0,12.0,12.0,12.0,XL2,Yes,43,0.75
+93,Potassium Nitrate (KNO₃),Oxidizing Solid,No,2027-11-10,1.4,1500.0,12.0,12.0,12.0,S1,Yes,60,0.76
+94,Calcium Carbonate (CaCO₃),Inorganic Solid,Yes,2026-10-30,1.1,1200.0,10.0,10.0,10.0,XXL,Yes,48,0.53
+95,"Phosphoric Acid (H₃PO₄, 85%)",Acidic Liquid,No,2027-04-10,1.3,1000.0,12.0,12.0,15.0,S1,Yes,54,0.67
+96,Sodium Peroxide (Na₂O₂),Oxidizing Solid,No,2027-05-25,1.2,1300.0,12.0,12.0,12.0,S1,Yes,32,0.71
+97,Lithium Carbonate (Li₂CO₃),Inorganic Salt Solid,Yes,2026-12-30,1.0,1400.0,15.0,15.0,15.0,S1,Yes,51,0.19

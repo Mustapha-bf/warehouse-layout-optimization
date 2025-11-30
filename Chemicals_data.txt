@@ -1,0 +1,912 @@
+Data base of AI project :
+
+Name : Hydrochloric Acid (37% Solution)
+Source: PubChem / ChemSpider
+Category: Corrosive Liquid
+Size: 10 × 10 × 22 cm (bottle)
+Weight: 1.25 kg
+Volume: 1000 mL (1 L)
+Stacking: Max 3 high (ventilated area, acid-resistant pallet)
+Expiry: 2027-05-12
+
+Name : Acetone (Lab Grade)
+Source: Reaxys / ChemExper
+Category: Flammable Solvent
+Size: 12 × 12 × 20 cm (jug)
+Weight: 0.9 kg
+Volume: 800 mL
+Stacking: Max 4 high (fireproof cabinet)
+Expiry: 2026-11-30
+
+Name : Sodium Hydroxide (NaOH Pellets)
+Source: ZINC / DrugBank
+Category: Caustic Solid
+Size: 15 × 15 × 10 cm (HDPE container)
+Weight: 2.0 kg
+Volume: 2250 cm³
+Stacking: Max 2 high (dry area, avoid moisture)
+Expiry: 2028-03-15
+
+Name : Ethanol (96%, Denatured)
+Source: KEGG / HMDB
+Category: Flammable Liquid
+Size: 8 × 8 × 18 cm (bottle)
+Weight: 0.75 kg
+Volume: 500 mL
+Stacking: Max 5 high (flammables storage)
+Expiry: 2025-12-01
+
+Name : Aspirin (Acetylsalicylic Acid)
+Source: ChEMBL / DrugBank
+Category: Pharmaceutical Powder
+Size: 5 × 5 × 5 cm (vial)
+Weight: 0.1 kg
+Volume: 125 cm³
+Stacking: Max 10 high (room temperature)
+Expiry: 2026-07-20
+
+Name : Sulfuric Acid (95-98%)
+Source: PubChem / ChemSpider
+Category: Corrosive Liquid
+Size: 12 × 12 × 25 cm (HDPE bottle)
+Weight: 1.8 kg
+Volume: 1000 mL
+Stacking: Max 2 high (acid-resistant secondary containment)
+Expiry: 2027-10-15
+
+Name : Dichloromethane (DCM)
+Source: Reaxys / ChemExper
+Category: Toxic Solvent
+Size: 10 × 10 × 20 cm (amber glass bottle)
+Weight: 1.33 kg
+Volume: 500 mL
+Stacking: Max 3 high (ventilated, away from light)
+Expiry: 2026-05-22
+
+Name : Potassium Permanganate (KMnO₄ Crystals)
+Source: ZINC / DrugBank
+Category: Oxidizing Solid
+Size: 8 × 8 × 12 cm (plastic jar)
+Weight: 0.5 kg
+Volume: 768 cm³
+Stacking: Max 4 high (separate from organics)
+Expiry: 2028-01-30
+
+Name : Formaldehyde (37% Aqueous Solution)
+Source: KEGG / HMDB
+Category: Toxic/Preservative Liquid
+Size: 15 × 15 × 20 cm (sealed HDPE bottle)
+Weight: 1.5 kg
+Volume: 1000 mL
+Stacking: Max 2 high (ventilated, cool storage)
+Expiry: 2025-09-10
+
+
+Name : Paracetamol (Acetaminophen Powder)
+Source: ChEMBL / DrugBank
+Category: Pharmaceutical
+Size: 6 × 6 × 6 cm (plastic vial)
+Weight: 0.15 kg
+Volume: 216 cm³
+Stacking: Max 8 high (dry, room temp)
+Expiry: 2027-04-05
+
+
+Name : Hydrogen Peroxide (30% Solution)
+Source: PubChem / ChemSpider
+Category: Oxidizer Liquid
+Size: 10 × 10 × 18 cm (dark plastic bottle)
+Weight: 1.1 kg
+Volume: 500 mL
+Stacking: Max 3 high (away from combustibles)
+Expiry: 2026-08-14
+
+
+Name : Sodium Chloride (NaCl, Lab Grade)
+Source: Reaxys / ChemExper
+Category: Inert Solid
+Size: 20 × 20 × 10 cm (HDPE container)
+Weight: 2.5 kg
+Volume: 4000 cm³
+Stacking: Max 6 high (any dry area)
+Expiry: 2030-12-31
+
+
+Name : Ethyl Acetate (Lab Grade)
+Source: KEGG / HMDB
+Category: Flammable Solvent
+Size: 10 × 10 × 15 cm (glass bottle)
+Weight: 0.9 kg
+Volume: 750 mL
+Stacking: Max 4 high (flammables cabinet)
+Expiry: 2026-03-18
+
+
+Name : Ibuprofen (Powder USP Grade)
+Source: ChEMBL / DrugBank
+Category: Pharmaceutical
+Size: 5 × 5 × 5 cm (vial)
+Weight: 0.1 kg
+Volume: 125 cm³
+Stacking: Max 10 high (controlled room temp)
+Expiry: 2027-11-22
+
+
+Name : Nitric Acid (65% Solution)
+Source: PubChem / ChemSpider
+Category: Corrosive/Oxidizer
+Size: 10 × 10 × 20 cm (HDPE bottle)
+Weight: 1.4 kg
+Volume: 1000 mL
+Stacking: Max 2 high (acid-resistant tray)
+Expiry: 2026-06-30
+
+Name : Methanol (ACS Reagent Grade)
+Source: PubChem / ChemSpider
+Category: Flammable Liquid
+Size: 10 × 10 × 20 cm (glass bottle with safety cap)
+Weight: 0.79 kg
+Volume: 1000 mL
+Stacking: Max 3 high (flammables storage, away from oxidizers)
+Expiry: 2026-09-15
+Special Notes: Store in explosion-proof refrigerator if below 15°C
+
+Name : Ammonium Hydroxide (28-30% NH3)
+Source: Reaxys / ChemExper
+Category: Corrosive Base
+Size: 12 × 12 × 25 cm (HDPE bottle)
+Weight: 1.2 kg
+Volume: 1000 mL
+Stacking: Max 2 high (ventilated area, separate from acids)
+Expiry: 2027-02-28
+Special Notes: Pressure-relief caps required
+
+Name : Silver Nitrate (Crystalline)
+Source: ZINC / DrugBank
+Category: Oxidizer/Light-Sensitive
+Size: 5 × 5 × 8 cm (amber glass bottle)
+Weight: 0.25 kg
+Volume: 200 cm³
+Stacking: Max 5 high (dark storage, secondary containment)
+Expiry: 2028-05-15
+
+Name : Acetic Acid (Glacial, 99.7%)
+Source: KEGG / HMDB
+Category: Corrosive Liquid
+Size: 10 × 10 × 18 cm (glass bottle)
+Weight: 1.05 kg
+Volume: 1000 mL
+Stacking: Max 3 high (acid storage cabinet)
+Expiry: 2027-07-30
+Special Notes: Vapor-tight containers required
+
+Name :  Calcium Chloride (Anhydrous Pellets)
+Source: ChEMBL / DrugBank
+Category: Desiccant
+Size: 15 × 15 × 12 cm (HDPE drum)
+Weight: 5.0 kg
+Volume: 2700 cm³
+Stacking: Max 4 high (dry storage area)
+Expiry: 2029-01-01
+
+Name : Hexane (HPLC Grade)
+Source: PubChem / ChemSpider
+Category: Flammable Solvent
+Size: 10 × 10 × 15 cm (glass bottle)
+Weight: 0.65 kg
+Volume: 500 mL
+Stacking: Max 4 high (flammables cabinet)
+Expiry: 2026-04-20
+
+Name : Potassium Hydroxide (KOH Pellets)
+Source: Reaxys / ChemExper
+Category: Caustic Solid
+Size: 15 × 15 × 10 cm (polypropylene container)
+Weight: 2.5 kg
+Volume: 2250 cm³
+Stacking: Max 2 high (dry area, separate from acids)
+Expiry: 2028-08-15
+
+Name : Glycerol (USP Grade)
+Source: KEGG / HMDB
+Category: Viscous Liquid
+Size: 12 × 12 × 20 cm (HDPE bottle)
+Weight: 1.26 kg
+Volume: 1000 mL
+Stacking: Max 5 high (general storage)
+Expiry: 2027-12-31
+
+Name : Sodium Bicarbonate (Food Grade)
+Source: ChEMBL / DrugBank
+Category: Inert Solid
+Size: 20 × 20 × 15 cm (plastic pail)
+Weight: 5.0 kg
+Volume: 6000 cm³
+Stacking: Max 6 high (dry storage)
+Expiry: 2029-06-30
+
+Name : Toluene (ACS Grade)
+Source: PubChem / ChemSpider
+Category: Flammable Solvent
+Size: 10 × 10 × 18 cm (metal can)
+Weight: 0.87 kg
+Volume: 1000 mL
+Stacking: Max 3 high (flammables storage)
+Expiry: 2026-10-15
+
+Name : Hydrofluoric Acid (48% Solution)
+Source: Reaxys / ChemExper
+Category: Extremely Corrosive
+Size: 10 × 10 × 15 cm (PTFE bottle)
+Weight: 1.1 kg
+Volume: 500 mL
+Stacking: Max 1 high (special acid cabinet)
+Expiry: 2025-12-31
+Special Notes: Requires calcium gluconate gel nearby
+
+Name : Phenolphthalein (Indicator Grade)
+Source: ZINC / DrugBank
+Category: Laboratory Reagent
+Size: 5 × 5 × 5 cm (glass vial)
+Weight: 0.05 kg
+Volume: 125 cm³
+Stacking: Max 10 high (general storage)
+Expiry: 2028-03-15
+
+Name : Isopropanol (99.5% IPA)
+Source: KEGG / HMDB
+Category: Flammable Liquid
+Size: 10 × 10 × 20 cm (HDPE bottle)
+Weight: 0.79 kg
+Volume: 1000 mL
+Stacking: Max 4 high (flammables storage)
+Expiry: 2026-11-30
+
+Name : Copper Sulfate (Pentahydrate Crystals)
+Source: ChEMBL / DrugBank
+Category: Toxic Solid
+Size: 10 × 10 × 12 cm (plastic jar)
+Weight: 1.2 kg
+Volume: 1200 cm³
+Stacking: Max 4 high (dry storage)
+Expiry: 2028-07-20
+
+Name : Chloroform (Stabilized)
+Source: PubChem / ChemSpider
+Category: Toxic Solvent
+Size: 10 × 10 × 15 cm (amber glass bottle)
+Weight: 1.48 kg
+Volume: 500 mL
+Stacking: Max 3 high (ventilated storage)
+Expiry: 2026-06-15
+Special Notes: Store with activated charcoal packet 
+ Name: Ammonium Nitrate (Granular)
+Source: PubChem / ChemSpider
+Category: Oxidizing Solid
+Size: 18 × 18 × 20 cm (HDPE container)
+Weight: 3.0 kg
+Volume: 3500 cm³
+Stacking: Max 3 high (cool, dry storage)
+Expiry: 2027-09-30
+
+Name: Sodium Bicarbonate (Pharmaceutical Grade)
+Source: Reaxys / ChemExper
+Category: Inert Solid
+Size: 25 × 25 × 20 cm (plastic bucket)
+Weight: 6.0 kg
+Volume: 8500 cm³
+Stacking: Max 5 high (dry, room temperature)
+Expiry: 2030-04-20
+
+Name: Potassium Dichromate (Crystalline)
+Source: ZINC / DrugBank
+Category: Toxic/Oxidizing Solid
+Size: 6 × 6 × 8 cm (amber glass bottle)
+Weight: 0.4 kg
+Volume: 350 cm³
+Stacking: Max 5 high (cool, dark place)
+Expiry: 2026-12-01
+
+Name: Glycerin (USP Grade)
+Source: KEGG / HMDB
+Category: Viscous Liquid
+Size: 10 × 10 × 20 cm (HDPE bottle)
+Weight: 1.15 kg
+Volume: 800 mL
+Stacking: Max 4 high (general storage)
+Expiry: 2027-11-10
+
+Name: Acetone (Anhydrous, Reagent Grade)
+Source: PubChem / ChemSpider
+Category: Flammable Solvent
+Size: 14 × 14 × 22 cm (glass bottle)
+Weight: 0.85 kg
+Volume: 600 mL
+Stacking: Max 3 high (flammables cabinet)
+Expiry: 2026-05-05
+
+Name: Hydrogen Chloride (Gas, Compressed)
+Source: Reaxys / ChemExper
+Category: Corrosive Gas
+Size: 30 × 15 × 15 cm (metal cylinder)
+Weight: 5.0 kg
+Volume: 500 L (gas)
+Stacking: Max 1 high (secure, ventilated area)
+Expiry: 2025-08-15
+
+Name: Calcium Carbonate (Ground Powder)
+Source: ZINC / DrugBank
+Category: Inert Solid
+Size: 20 × 20 × 25 cm (plastic bucket)
+Weight: 4.0 kg
+Volume: 8000 cm³
+Stacking: Max 6 high (dry, room temperature)
+Expiry: 2028-03-01
+
+Name: Sodium Hypochlorite (5% Solution)
+Source: KEGG / HMDB
+Category: Oxidizing Liquid
+Size: 10 × 10 × 18 cm (plastic bottle)
+Weight: 1.2 kg
+Volume: 1000 mL
+Stacking: Max 3 high (ventilated, cool storage)
+Expiry: 2027-02-28
+
+Name: Tetrahydrofuran (THF, HPLC Grade)
+Source: Reaxys / ChemExper
+Category: Flammable Solvent
+Size: 8 × 8 × 16 cm (glass bottle)
+Weight: 0.7 kg
+Volume: 500 mL
+Stacking: Max 3 high (flammables storage)
+Expiry: 2026-11-01
+
+Name: Sodium Chloride (Food Grade)
+Source: ChEMBL / DrugBank
+Category: Inert Solid
+Size: 20 × 20 × 20 cm (plastic pail)
+Weight: 3.5 kg
+Volume: 5000 cm³
+Stacking: Max 6 high (dry storage)
+Expiry: 2030-01-15
+
+
+Name: Potassium Nitrate (KNO₃) Source: PubChem / ChemSpider
+Category: Oxidizer Solid
+Size: 12 × 12 × 14 cm (plastic container)
+Weight: 1.8 kg
+Volume: 1440 cm³
+Stacking: Max 3 high (cool, dry area)
+Expiry: 2027-06-05
+
+Name: Magnesium Sulfate (Heptahydrate)
+Source: KEGG / HMDB
+Category: Inert Solid
+Size: 8 × 8 × 10 cm (HDPE jar)
+Weight: 1.0 kg
+Volume: 800 cm³
+Stacking: Max 5 high (general storage)
+Expiry: 2028-04-25
+
+Name: Sodium Bisulfate (Granular)
+Source: Reaxys / ChemExper
+Category: Acidic Solid
+Size: 10 × 10 × 15 cm (plastic container)
+Weight: 1.2 kg
+Volume: 1200 cm³
+Stacking: Max 4 high (dry storage)
+Expiry: 2026-09-30
+
+Name: Zinc Chloride (ZnCl₂ Solution, 50%)
+Source: ZINC / DrugBank
+Category: Corrosive Liquid
+Size: 10 × 10 × 18 cm (plastic bottle)
+Weight: 1.3 kg
+Volume: 800 mL
+Stacking: Max 3 high (ventilated, acid storage)
+Expiry: 2027-03-15
+
+Name: Sodium Thiosulfate (Na₂S₂O₃)
+Source: ChEMBL / DrugBank
+Category: Reducing Agent Solid
+Size: 8 × 8 × 8 cm (glass bottle)
+Weight: 0.8 kg
+Volume: 640 cm³
+Stacking: Max 6 high (cool, dry storage)
+Expiry: 2026-12-01
+
+Name: Carbon Tetrachloride (CCl₄)
+Source: PubChem / ChemSpider
+Category: Toxic Solvent
+Size: 10 × 10 × 20 cm (amber glass bottle)
+Weight: 1.6 kg
+Volume: 500 mL
+Stacking: Max 3 high (well-ventilated storage)
+Expiry: 2026-07-20
+
+Name: Sodium Acetate (NaOAc)
+Source: KEGG / HMDB
+Category: Inorganic Salt Solid
+Size: 12 × 12 × 10 cm (plastic bottle)
+Weight: 1.4 kg
+Volume: 1440 cm³
+Stacking: Max 5 high (room temperature)
+Expiry: 2027-01-15
+
+Name: Butanol (n-Butyl Alcohol, 99%)
+Source: Reaxys / ChemExper
+Category: Flammable Liquid
+Size: 12 × 12 × 25 cm (metal can)
+Weight: 1.0 kg
+Volume: 1000 mL
+Stacking: Max 3 high (flammable storage)
+Expiry: 2026-02-05
+
+Name: Lithium Hydroxide (LiOH)
+Source: ZINC / DrugBank
+Category: Caustic Solid
+Size: 15 × 15 × 12 cm (HDPE container)
+Weight: 2.6 kg
+Volume: 2700 cm³
+Stacking: Max 2 high (cool, dry area)
+Expiry: 2028-05-01
+
+Name: Lead (II) Nitrate (Pb(NO₃)₂)
+Source: PubChem / ChemSpider
+Category: Toxic/Oxidizer Solid
+Size: 10 × 10 × 15 cm (glass container)
+Weight: 1.4 kg
+Volume: 1200 cm³
+Stacking: Max 3 high (dark, dry area)
+Expiry: 2027-09-10
+
+Name: Sodium Hypochlorite (5%)
+Source: KEGG / HMDB
+Category: Corrosive Liquid
+Size: 15 × 15 × 25 cm (HDPE bottle)
+Weight: 1.2 kg
+Volume: 1000 mL
+Stacking: Max 2 high (cool, ventilated area)
+Expiry: 2026-11-12
+
+Name: Hydroxychloroquine Sulfate
+Source: ChEMBL / DrugBank
+Category: Pharmaceutical Powder
+Size: 8 × 8 × 6 cm (plastic vial)
+Weight: 0.2 kg
+Volume: 150 cm³
+Stacking: Max 10 high (dry, controlled temperature)
+Expiry: 2028-02-19
+
+Name: Sodium Peroxide (Na₂O₂)
+Source: Reaxys / ChemExper
+Category: Oxidizer Solid
+Size: 10 × 10 × 10 cm (metal canister)
+Weight: 1.0 kg
+Volume: 1000 cm³
+Stacking: Max 3 high (dry, cool area)
+Expiry: 2027-08-05
+
+Name: Potassium Chloride (KCl, Crystalline)
+Source: ZINC / DrugBank
+Category: Inert Solid
+Size: 12 × 12 × 12 cm (plastic jar)
+Weight: 1.5 kg
+Volume: 1500 cm³
+Stacking: Max 5 high (dry storage)
+Expiry: 2030-05-25
+
+Name: Manganese Dioxide (MnO₂)
+Source: PubChem / ChemSpider
+Category: Oxidizing Solid
+Size: 10 × 10 × 10 cm (HDPE container)
+Weight: 0.9 kg
+Volume: 800 cm³
+Stacking: Max 4 high (cool, dry area)
+Expiry: 2028-12-15
+
+Name: Chlorine Gas (Compressed, 100% Pure)
+Source: Reaxys / ChemExper
+Category: Toxic Gas
+Size: 20 × 20 × 60 cm (gas cylinder)
+Weight: 7.0 kg
+Volume: 1.5 m³
+Stacking: Max 2 high (specialized storage area)
+Expiry: 2026-04-30
+
+Name: Sodium Citrate (Dihydrate)
+Source: KEGG / HMDB
+Category: Inert Solid
+Size: 12 × 12 × 10 cm (plastic bag)
+Weight: 1.3 kg
+Volume: 1300 cm³
+Stacking: Max 6 high (cool, dry storage)
+Expiry: 2028-09-10  
+Name: Ammonium Dichromate (NH₄)₂Cr₂O₇
+Source: PubChem / ChemSpider
+Category: Oxidizing Solid
+Size: 10 × 10 × 15 cm (plastic bottle)
+Weight: 1.5 kg
+Volume: 1200 cm³
+Stacking: Max 4 high (cool, dry place)
+Expiry: 2026-08-15
+
+Name: Acetone (C₃H₆O)
+Source: KEGG / HMDB
+Category: Flammable Liquid
+Size: 10 × 10 × 20 cm (glass container)
+Weight: 1.2 kg
+Volume: 1000 mL
+Stacking: Max 3 high (ventilated, cool storage)
+Expiry: 2027-05-01
+
+Name: Ferric Chloride (FeCl₃)
+Source: ZINC / DrugBank
+Category: Corrosive Solid
+Size: 12 × 12 × 12 cm (plastic container)
+Weight: 1.7 kg
+Volume: 1500 cm³
+Stacking: Max 5 high (dry, cool area)
+Expiry: 2027-02-20
+
+Name: Potassium Permanganate (KMnO₄)
+Source: ChEMBL / DrugBank
+Category: Oxidizing Solid
+Size: 12 × 12 × 12 cm (HDPE bottle)
+Weight: 1.0 kg
+Volume: 1200 cm³
+Stacking: Max 4 high (dry, cool storage)
+Expiry: 2026-09-30
+
+Name: Sodium Carbonate (Na₂CO₃)
+Source: PubChem / ChemSpider
+Category: Inorganic Salt Solid
+Size: 15 × 15 × 15 cm (plastic bag)
+Weight: 2.0 kg
+Volume: 2250 cm³
+Stacking: Max 6 high (dry, cool storage)
+Expiry: 2028-04-10
+
+Name: Toluene (C₆H₅CH₃)
+Source: Reaxys / ChemExper
+Category: Flammable Liquid
+Size: 10 × 10 × 18 cm (glass bottle)
+Weight: 1.1 kg
+Volume: 900 mL
+Stacking: Max 4 high (flammable storage)
+Expiry: 2027-07-25
+
+Name: Hydrogen Peroxide (H₂O₂, 30%)
+Source: ZINC / DrugBank
+Category: Oxidizer Liquid
+Size: 12 × 12 × 20 cm (plastic bottle)
+Weight: 1.4 kg
+Volume: 1000 mL
+Stacking: Max 3 high (cool, dry area)
+Expiry: 2027-06-10
+
+Name: Sodium Hydroxide (NaOH, Flakes)
+Source: KEGG / HMDB
+Category: Caustic Solid
+Size: 8 × 8 × 12 cm (HDPE container)
+Weight: 1.3 kg
+Volume: 1000 cm³
+Stacking: Max 4 high (dry storage)
+Expiry: 2026-12-05
+
+Name: Sulfuric Acid (H₂SO₄, 98%)
+Source: PubChem / ChemSpider
+Category: Corrosive Liquid
+Size: 12 × 12 × 20 cm (glass container)
+Weight: 1.6 kg
+Volume: 1000 mL
+Stacking: Max 2 high (acid storage)
+Expiry: 2027-03-15
+
+Name: Calcium Chloride (CaCl₂)
+Source: ZINC / DrugBank
+Category: Inorganic Salt Solid
+Size: 10 × 10 × 15 cm (plastic bag)
+Weight: 1.8 kg
+Volume: 1500 cm³
+Stacking: Max 5 high (dry, cool place)
+Expiry: 2026-10-05
+
+Name: Potassium Iodide (KI)
+Source: Reaxys / ChemExper
+Category: Inorganic Salt Solid
+Size: 12 × 12 × 12 cm (HDPE bottle)
+Weight: 1.2 kg
+Volume: 1200 cm³
+Stacking: Max 4 high (cool, dry area)
+Expiry: 2027-01-25
+
+Name: Ammonium Nitrate (NH₄NO₃)
+Source: ChEMBL / DrugBank
+Category: Explosive Solid
+Size: 15 × 15 × 15 cm (plastic container)
+Weight: 2.0 kg
+Volume: 2250 cm³
+Stacking: Max 2 high (regulated storage)
+Expiry: 2028-03-01
+
+Name: Formaldehyde (HCHO, 37%)
+Source: KEGG / HMDB
+Category: Toxic Liquid
+Size: 12 × 12 × 18 cm (glass bottle)
+Weight: 1.4 kg
+Volume: 1000 mL
+Stacking: Max 3 high (ventilated storage)
+Expiry: 2026-09-05
+
+Name: Phosphoric Acid (H₃PO₄, 85%)
+Source: ZINC / DrugBank
+Category: Acidic Liquid
+Size: 12 × 12 × 20 cm (plastic container)
+Weight: 1.5 kg
+Volume: 1000 mL
+Stacking: Max 4 high (acid storage)
+Expiry: 2027-01-10
+
+
+Name: Nitric Acid (HNO₃, 70%)
+Source: PubChem / ChemSpider
+Category: Corrosive Liquid
+Size: 12 × 12 × 20 cm (glass container)
+Weight: 1.5 kg
+Volume: 1000 mL
+Stacking: Max 3 high (acid storage)
+Expiry: 2027-11-05
+
+Name: Sodium Bicarbonate (NaHCO₃)
+Source: KEGG / HMDB
+Category: Inorganic Salt Solid
+Size: 12 × 12 × 12 cm (plastic bag)
+Weight: 1.0 kg
+Volume: 1200 cm³
+Stacking: Max 4 high (dry, cool storage)
+Expiry: 2028-02-20
+
+Name: Magnesium Sulfate (MgSO₄)
+Source: Reaxys / ChemExper
+Category: Inorganic Salt Solid
+Size: 15 × 15 × 15 cm (plastic bag)
+Weight: 1.5 kg
+Volume: 1800 cm³
+Stacking: Max 5 high (cool, dry storage)
+Expiry: 2026-12-15
+
+Name: Hydrogen Chloride (HCl, 37%)
+Source: ZINC / DrugBank
+Category: Corrosive Gas Liquid
+Size: 10 × 10 × 15 cm (glass bottle)
+Weight: 1.0 kg
+Volume: 800 mL
+Stacking: Max 3 high (ventilated storage)
+Expiry: 2027-04-01
+
+Name: Zinc Sulfate (ZnSO₄)
+Source: ChEMBL / DrugBank
+Category: Inorganic Salt Solid
+Size: 12 × 12 × 12 cm (plastic bag)
+Weight: 1.0 kg
+Volume: 1200 cm³
+Stacking: Max 4 high (dry, cool storage)
+Expiry: 2026-11-10
+
+Name: Acetic Acid (CH₃COOH, 99%)
+Source: KEGG / HMDB
+Category: Acidic Liquid
+Size: 10 × 10 × 15 cm (glass container)
+Weight: 1.2 kg
+Volume: 1000 mL
+Stacking: Max 3 high (cool, dry storage)
+Expiry: 2027-09-05
+
+Name: Sodium Nitrite (NaNO₂)
+Source: PubChem / ChemSpider
+Category: Toxic Solid
+Size: 15 × 15 × 15 cm (plastic container)
+Weight: 1.4 kg
+Volume: 1500 cm³
+Stacking: Max 4 high (cool, dry storage)
+Expiry: 2027-03-15
+
+Name: Potassium Chloride (KCl)
+Source: Reaxys / ChemExper
+Category: Inorganic Salt Solid
+Size: 12 × 12 × 12 cm (plastic bag)
+Weight: 1.1 kg
+Volume: 1300 cm³
+Stacking: Max 5 high (cool, dry storage)
+Expiry: 2028-06-01
+
+Name: Calcium Hydroxide (Ca(OH)₂)
+Source: ZINC / DrugBank
+Category: Caustic Solid
+Size: 10 × 10 × 12 cm (HDPE container)
+Weight: 1.3 kg
+Volume: 1200 cm³
+Stacking: Max 4 high (dry, cool storage)
+Expiry: 2026-08-15
+
+Name: Sodium Thiosulfate (Na₂S₂O₃)
+Source: KEGG / HMDB
+Category: Inorganic Salt Solid
+Size: 12 × 12 × 12 cm (plastic container)
+Weight: 1.0 kg
+Volume: 1200 cm³
+Stacking: Max 4 high (cool, dry storage)
+Expiry: 2026-10-10
+
+Name: Aluminum Chloride (AlCl₃)
+Source: PubChem / ChemSpider
+Category: Corrosive Solid
+Size: 12 × 12 × 12 cm (plastic container)
+Weight: 1.3 kg
+Volume: 1200 cm³
+Stacking: Max 4 high (dry, cool storage)
+Expiry: 2027-05-10
+
+Name: Lead(II) Nitrate (Pb(NO₃)₂)
+Source: Reaxys / ChemExper
+Category: Toxic Solid
+Size: 10 × 10 × 15 cm (plastic container)
+Weight: 1.5 kg
+Volume: 1500 cm³
+Stacking: Max 4 high (cool, dry storage)
+Expiry: 2027-12-15
+
+
+Name: Sodium Carbonate (Na₂CO₃)
+Source: KEGG / ChemSpider
+Category: Inorganic Salt Solid
+Size: 15 × 15 × 15 cm (plastic bag)
+Weight: 1.2 kg
+Volume: 1500 cm³
+Stacking: Max 5 high (cool, dry storage)
+Expiry: 2026-07-20
+
+Name: Hydrochloric Acid (HCl, 37%)
+Source: PubChem / ChemSpider
+Category: Corrosive Liquid
+Size: 10 × 10 × 12 cm (glass bottle)
+Weight: 1.1 kg
+Volume: 1000 mL
+Stacking: Max 3 high (ventilated storage)
+Expiry: 2027-02-15
+
+Name: Sodium Hypochlorite (NaOCl)
+Source: Reaxys / ChemExper
+Category: Oxidizing Liquid
+Size: 12 × 12 × 12 cm (plastic bottle)
+Weight: 1.3 kg
+Volume: 1200 mL
+Stacking: Max 3 high (cool, dry storage)
+Expiry: 2027-05-05
+
+Name: Potassium Iodide (KI)
+Source: ZINC / DrugBank
+Category: Inorganic Salt Solid
+Size: 15 × 15 × 12 cm (plastic container)
+Weight: 1.4 kg
+Volume: 1500 cm³
+Stacking: Max 4 high (cool, dry storage)
+Expiry: 2026-11-01
+
+Name: Ammonium Chloride (NH₄Cl)
+Source: KEGG / HMDB
+Category: Inorganic Salt Solid
+Size: 12 × 12 × 12 cm (plastic bag)
+Weight: 1.1 kg
+Volume: 1300 cm³
+Stacking: Max 4 high (dry, cool storage)
+Expiry: 2026-10-15
+
+Name: Acetone (C₃H₆O)
+Source: PubChem / ChemSpider
+Category: Organic Solvent Liquid
+Size: 12 × 12 × 12 cm (glass container)
+Weight: 1.0 kg
+Volume: 900 mL
+Stacking: Max 3 high (cool, ventilated storage)
+Expiry: 2027-01-25
+
+Name: Magnesium Oxide (MgO)
+Source: Reaxys / ChemExper
+Category: Inorganic Solid
+Size: 10 × 10 × 12 cm (plastic bag)
+Weight: 1.2 kg
+Volume: 1300 cm³
+Stacking: Max 4 high (cool, dry storage)
+Expiry: 2026-09-30
+
+Name: Potassium Permanganate (KMnO₄)
+Source: ZINC / DrugBank
+Category: Oxidizing Solid
+Size: 12 × 12 × 12 cm (plastic container)
+Weight: 1.3 kg
+Volume: 1400 cm³
+Stacking: Max 5 high (cool, dry storage)
+Expiry: 2027-08-20
+
+Name: Sulfuric Acid (H₂SO₄, 98%)
+Source: PubChem / ChemSpider
+Category: Corrosive Liquid
+Size: 10 × 10 × 15 cm (glass container)
+Weight: 1.5 kg
+Volume: 1000 mL
+Stacking: Max 3 high (ventilated storage)
+Expiry: 2026-12-01
+
+Name: Sodium Chloride (NaCl)
+Source: Reaxys / ChemExper
+Category: Inorganic Salt Solid
+Size: 15 × 15 × 15 cm (plastic bag)
+Weight: 1.0 kg
+Volume: 1600 cm³
+Stacking: Max 6 high (cool, dry storage)
+Expiry: 2027-06-10
+
+Name: Potassium Sulfate (K₂SO₄)
+Source: KEGG / HMDB
+Category: Inorganic Salt Solid
+Size: 15 × 15 × 15 cm (plastic bag)
+Weight: 1.2 kg
+Volume: 1700 cm³
+Stacking: Max 5 high (cool, dry storage)
+Expiry: 2026-08-30
+
+Name: Sodium Acetate (NaOAc)
+Source: ZINC / ChemSpider
+Category: Inorganic Salt Solid
+Size: 12 × 12 × 12 cm (plastic container)
+Weight: 1.3 kg
+Volume: 1300 cm³
+Stacking: Max 4 high (cool, dry storage)
+Expiry: 2027-07-15
+
+Name: Potassium Nitrate (KNO₃)
+Source: Reaxys / ChemExper
+Category: Oxidizing Solid
+Size: 12 × 12 × 12 cm (plastic container)
+Weight: 1.4 kg
+Volume: 1500 cm³
+Stacking: Max 4 high (cool, dry storage)
+Expiry: 2027-11-10
+
+Name: Calcium Carbonate (CaCO₃)
+Source: PubChem / ChemSpider
+Category: Inorganic Solid
+Size: 10 × 10 × 10 cm (plastic bag)
+Weight: 1.1 kg
+Volume: 1200 cm³
+Stacking: Max 4 high (cool, dry storage)
+Expiry: 2026-10-30
+
+Name: Phosphoric Acid (H₃PO₄, 85%)
+Source: KEGG / ChemSpider
+Category: Acidic Liquid
+Size: 12 × 12 × 15 cm (glass bottle)
+Weight: 1.3 kg
+Volume: 1000 mL
+Stacking: Max 3 high (ventilated storage)
+Expiry: 2027-04-10
+
+Name: Sodium Peroxide (Na₂O₂)
+Source: ZINC / ChemSpider
+Category: Oxidizing Solid
+Size: 12 × 12 × 12 cm (plastic container)
+Weight: 1.2 kg
+Volume: 1300 cm³
+Stacking: Max 5 high (cool, dry storage)
+Expiry: 2027-05-25
+
+Name: Lithium Carbonate (Li₂CO₃)
+Source: PubChem / ChemSpider
+Category: Inorganic Salt Solid
+Size: 15 × 15 × 15 cm (plastic bag)
+Weight: 1.0 kg
+Volume: 1400 cm³
+Stacking: Max 5 high (cool, dry storage)
+Expiry: 2026-12-30
